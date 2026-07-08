@@ -1,0 +1,58 @@
+canonical_identifier: bkk:krp/KR6t0268/T/v1
+canonical_location: https://kanripo.org/bkk/KR6t0268/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0268_001-T.yaml, hash: 'sha256:99366a04b68b45fed7a00edbe63bc63548b16eb321a7b5a3294975a3e64b871e'}
+  - {seq: 2, filename: KR6t0268_002-T.yaml, hash: 'sha256:65fcf5ae928cad1728efd0233938bef5537984f16bbca0da6721afe27c8c27aa'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0268_001-T.markers.yaml, hash: 'sha256:59911f200f7e2b8c89ce55d7e3c0b59ee244f6d7788cb0cc4b5ba742ccd3b109'}
+  - {seq: 2, role: markers, filename: assets/KR6t0268_002-T.markers.yaml, hash: 'sha256:1ce44168fdfe6cf94cc1d0771936c5823f7c7aa72418649d450fee76edee3ded'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 37158
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 21828
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6t0268_T_002-0028b01.h.2
+    span:
+    - body
+    - 0
+    - 21828
+  label: 特賜佛日常光國師空谷和尚
+  type: section
+  level: 2
+metadata:
+  title: 常光國師語録
+  identifiers:
+    krp: KR6t0268
+    canon: T
+    vol: '81'
+    'no': '2562'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0268.xml
+  edition:
+    short: T
+hash: sha256:c34dcba9d3c016c128e319c41ff612e5a715781408671cb1e80950e52d478b6c
